@@ -1,0 +1,13 @@
+.venv
+dataset_augmented/
+dataset_splitted/
+dental_project/
+mobilenet_results/
+results/
+runs/
+test2/
+unet_results/
+unet_dataset/
+yolov8cls_dataset/
+Caries_Dataset/
+.vscode/
