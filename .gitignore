@@ -11,3 +11,12 @@ unet_dataset/
 yolov8cls_dataset/
 Caries_Dataset/
 .vscode/
+evaluation_results/
+mobilenet_dataset/
+yolo_results/
+*.drawio
+*.json
+*.zip
+*.png
+*.code-workspace
+.claude/

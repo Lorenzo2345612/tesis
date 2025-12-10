@@ -1,0 +1,4 @@
+# Image augmentation for Caries_Dataset (Albumentations)
+albumentations>=1.4.0
+opencv-python>=4.8.0
+numpy>=1.24.0
